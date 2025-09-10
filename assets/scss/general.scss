@@ -1,0 +1,193 @@
+.market {
+	min-height: calc(100vh - 590px);
+	padding-bottom: 38px;
+}
+
+.po-ev * {
+	pointer-events: none;
+}
+
+.request {
+	padding: 12px;
+
+	&-item {
+		padding: 6px;
+		margin-right: 12px;
+
+		img {
+			margin-right: 6px;
+		}
+	}
+}
+
+.nft {
+	margin-top: 12px;
+
+	&-amount {
+		max-width: 168px;
+	}
+
+	&-order {
+		@include media-breakpoint-up(lg) {
+			&:first-child {
+				order: 1;
+			}
+
+			&:nth-child(2) {
+				order: 3;
+			}
+
+			&:nth-child(3) {
+				order: 5;
+			}
+
+			&:nth-child(4) {
+				order: 2;
+			}
+
+			&:nth-child(5) {
+				order: 4;
+			}
+
+			&:nth-child(6) {
+				order: 6;
+			}
+		}
+	}
+
+	&s-block {
+		margin: 0 6px;
+	}
+
+	&:hover {
+		&.border-red-active {
+			border: 1px solid rgba($red, 1) !important;
+		}
+
+		&.border-pink-active {
+			border: 1px solid rgba($pink, 1) !important;
+		}
+
+		&.border-purple-active {
+			border: 1px solid rgba($purple, 1) !important;
+		}
+
+		&.border-primary-50-active {
+			border: 1px solid rgba($primary, 1) !important;
+		}
+
+		&.border-secondary-50-active {
+			border: 1px solid rgba($secondary, 1) !important;
+		}
+
+		&.border-light-blue-active {
+			border: 1px solid rgba($light-blue, 1) !important;
+		}
+	}
+}
+
+.container-sm {
+	@include media-breakpoint-up(lg) {
+		max-width: 844px;
+	}
+}
+
+.pointer {
+	cursor: pointer !important;
+}
+
+.me-18 {
+	margin-right: 18px;
+}
+
+.p-12 {
+	padding: 12px;
+}
+
+.fs {
+	&-1 {
+		@include media-breakpoint-up(lg) {
+			font-size: 64px !important;
+		}
+	}
+}
+
+.block-title {
+	@include media-breakpoint-up(lg) {
+		font-size: 40px !important;
+	}
+}
+.block-text {
+    line-height: 24px;
+}
+
+.fade {
+	&-enter-active,
+	&-leave-active {
+		transition: opacity 0.2s;
+	}
+
+	&-enter,
+	&-leave-active {
+		opacity: 0;
+	}
+}
+
+.modal {
+	transition: all 0.2s ease;
+
+	&-content {
+		transition: all 0.2s ease;
+	}
+
+	&-dialog {
+		max-width: 404px;
+
+		&.sm {
+			max-width: 341px;
+		}
+	}
+
+	&-enter,
+	&-leave-active {
+		opacity: 0;
+	}
+
+	&-enter .modal-content,
+	&-leave-active .modal-content {
+		transform: translateY(-100%);
+		transform: translateY(-100%);
+	}
+}
+
+.after {
+	position: relative;
+
+	&::after {
+		position: absolute;
+		content: "";
+		top: 0;
+		bottom: 0;
+		margin: auto;
+		width: 8px;
+		height: 8px;
+		border-top: 2px solid $body-color;
+		border-left: 2px solid $body-color;
+		transform: rotate(225deg);
+		transition: 0.2s;
+	}
+
+	&-open {
+		&::after {
+			transform: rotate(45deg);
+		}
+	}
+}
+
+.m-n {
+    margin: -1px;
+}
+
+.walletconnect-qrcode__base {
+    transform: translateY(0) !important;
+}

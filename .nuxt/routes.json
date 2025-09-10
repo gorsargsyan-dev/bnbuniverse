@@ -1,0 +1,37 @@
+[
+  {
+    "name": "case",
+    "path": "/case",
+    "component": "/home/developer/Downloads/nuxt2/pages/case.vue",
+    "chunkName": "pages/case",
+    "_name": "_6c710ab3"
+  },
+  {
+    "name": "index",
+    "path": "/",
+    "component": "/home/developer/Downloads/nuxt2/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_67a26a42"
+  },
+  {
+    "name": "nfts-item-id",
+    "path": "/nfts/item/:id?",
+    "component": "/home/developer/Downloads/nuxt2/pages/nfts/item/_id.vue",
+    "chunkName": "pages/nfts/item/_id",
+    "_name": "_724276ba"
+  },
+  {
+    "name": "farms-tab",
+    "path": "/farms/:tab?",
+    "component": "/home/developer/Downloads/nuxt2/pages/farms/_tab.vue",
+    "chunkName": "pages/farms/_tab",
+    "_name": "_64005deb"
+  },
+  {
+    "name": "nfts-tab",
+    "path": "/nfts/:tab?",
+    "component": "/home/developer/Downloads/nuxt2/pages/nfts/_tab.vue",
+    "chunkName": "pages/nfts/_tab",
+    "_name": "_53e68d3b"
+  }
+]

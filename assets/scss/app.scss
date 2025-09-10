@@ -1,0 +1,201 @@
+// Import Bootstrap and BootstrapVue source SCSS files
+@import "~bootstrap/scss/bootstrap";
+@import "~animate.css/animate";
+@import "./variables";
+@import "./general";
+
+/* ---------- common ---------- */
+html,
+body,
+#__nuxt {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Kanit", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+}
+
+main {
+    padding-top: 80px;
+    min-height: calc(100vh - 421px);
+    @include media-breakpoint-up(lg) {
+        padding-top: 92px;
+    }
+}
+
+input {
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    &:focus-visible {
+        outline: none;
+    }
+
+    &[type="number"] {
+        -moz-appearance: textfield;
+    }
+}
+
+.cursor-default {
+    cursor: default;
+}
+
+.small {
+    &-1 {
+        font-size: 12px;
+    }
+
+    &-2 {
+        font-size: 11px;
+    }
+
+    &-3 {
+        font-size: 10px;
+    }
+}
+
+.modal.show {
+    display: block;
+    background: rgba($body-color, 0.2);
+}
+
+.btn {
+    min-width: 162px;
+
+    &-sm {
+        min-width: 148px;
+    }
+
+    &:focus {
+        box-shadow: none;
+    }
+
+    &-plus,
+    &-minus {
+        min-width: 48px;
+        padding: 5px 10px;
+        box-shadow: 0 0 6px rgba(78, 235, 75, 0.25);
+
+        &:hover {
+            background: rgba($green, 0.2) !important;
+        }
+
+        &:focus {
+            color: white !important;
+            background: $green !important;
+        }
+    }
+
+    &-learn {
+        min-width: 132px;
+    }
+
+    &-secondary-active {
+        &:hover {
+            background: rgba($secondary, 0.5) !important;
+        }
+
+        &:focus {
+            background: $secondary !important;
+        }
+    }
+
+    &-green-active {
+        &:hover {
+            background: $green !important;
+        }
+
+        &:focus {
+            background: rgba($green, 1) !important;
+        }
+
+        &:disabled {
+            background: white !important;
+        }
+    }
+
+    &-red-active {
+        &:hover {
+            background: $red !important;
+        }
+
+        &:focus {
+            background: rgba($red, 1) !important;
+        }
+
+        &:disabled {
+            background: white !important;
+        }
+    }
+    &-buy,
+	&-sell {
+		min-width: 112px;
+		padding: 20px 0;
+	}
+}
+
+.dropdown {
+    &-menu {
+        width: 195px;
+        visibility: hidden;
+    }
+
+    &-item {
+        &:first-child {
+            border-top-left-radius: $border-radius - 1;
+            border-top-right-radius: $border-radius - 1;
+        }
+
+        &:last-child {
+            border-bottom-left-radius: $border-radius - 1;
+            border-bottom-right-radius: $border-radius - 1;
+        }
+
+        &:hover {
+            background: rgba($body-color, 0.1);
+        }
+
+        &:focus {
+            background: rgba($body-color, 0.2);
+        }
+
+        &.disabled {
+            opacity: 0.8;
+            pointer-events: none;
+            cursor: default;
+        }
+    }
+}
+
+.dropdown-container {
+    display: none;
+    position: absolute;
+}
+
+.navbar-link:hover .dropdown-container {
+    @include media-breakpoint-up(md) {
+        display: block;
+    }
+}
+
+.img-fit {
+    object-position: center;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+// =================================================
+.animated {
+    opacity: 0;
+    display: block;
+    transform: translate3d(0, 100px, 0);
+}
